@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header style="background-color: rgba(106, 145, 145, 0.582); padding:10px ; border-radius:20px;" >
+       <span  style="text-align:center" >
+        <h2  ><span style="color: blue;">TELANGANA STATE ROAD TRANSPORT CORPORATION</span></h2>
+         <h3>GENERAL BUS PASS APPLICATION</h3>
+       </span>
+    </header>
+    <form autocomplete="off">
+    <fieldset style="background-color: #f2eeeed8;">
+       
+       <legend><span style="color: blue;"><b>Applicant Details</b> </span></legend>
+     
+       <label for="name">Name <span style="color: red;">*</span>:</label>
+       <input type="text" id="name" required>&nbsp;    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
+        <label for="father">Father's/Guardian's Name <span style="color: red;">*</span>:</label>
+       <input type="text" id="father"><br><br>
+        <label for="dob">Date of Birth<span style="color: red;">*</span>:</label>
+        <input type="date" id ="dob">&nbsp;    &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp;
+       <label for="gender" >Gender <span style="color: red;">*</span></label>
+       <input type="radio" name="gender">Female
+       <input type="radio" name="gender">Male <br><br>
+       <label for="age" required>Age As on:</label>
+       <input type="checkbox" id="age"> year(s)
+       <input type="checkbox" id="age">Month(s)
+       <input type="checkbox" id="age"> Day(s)  &nbsp; &nbsp;&nbsp;&nbsp;
+       <label for="aadhar">Aadhar No:</label>
+       <input type="number" id="aadhar"><br><br>
+       <label for="wts">WhatsApp No<span style="color: red;">*</span></label>
+       <input type="number" id="wts" required>&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+       <label for="email">E-mail id <span style="color: red;">*</span></label>
+       <input type="email" id="email" required><br><br>
+       <label for="photo">Photo<span style="color: red;">*</span></label>
+       <input type="file" id="photo" required>
+    </fieldset>
+
+
+    <fieldset style="background-color: #f2eeeed8;">
+        <legend><span style="color: blue;"><b>Residental Details</b></span></legend>
+         
+       <label for="addr">Applicant Address<span style="color: red;">*</span>:</label>
+       <textarea name="addr" id="addr" required  maxlength="20"> </textarea>&nbsp;    &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;
+        <label for="dis">District <span style="color: red;">*</span>:</label>
+       <select>
+            <option  selected>Hyderabad</option>
+             <option >Kphb</option>
+       </select> <br><br>
+        <label for="">Mandal <span style="color: red;">*</span></label>
+       <select>
+        <option  selected>Hyderabad</option>
+        <option >Kphb</option>
+        <option >Hitechcity</option>
+       </select> &nbsp;    &nbsp;  &nbsp;  &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;  &nbsp;  &nbsp;
+       <label for="">Village <span style="color: red;">*</span></label>
+          <select>
+             <option  selected>Hyderabad</option>
+             <option >shapoornagar</option>
+             <option >kukatpally</option>
+             <option >chinthal</option>
+              <option >Hitechcity</option>
+              <option >Kphb</option>
+            </select><br><br>
+        <label for="pin">Pincode<span style="color: red;">*</span></label>
+        <input type="number" id="pin" required>&nbsp; &nbsp; &nbsp;
+    </fieldset>
+
+
+
+
+    <fieldset style="background-color: #f2eeeed8;">
+        <legend><span style="color: blue;"><b>Pass Type </b></span></legend>
+         
+         <label for="city"> City<span style="color: red;">*</span>:</label>
+            <select id="city">
+                <option  selected>Hyderabad</option>
+                <option >sangareddy</option>
+            </select> <br><br>
+
+
+         <label for="type">Pass Type <span style="color: red;">*</span></label>
+            <select id="type" max-length="20">
+                <option  selected>------Select------</option>
+                <option >GREATER PASS</option>
+                <option >GENERAL ORDINARY ROUTE PASS MTLY</option>
+                <option >GENERAL METRO EXPRESS ROUTE PASS MTLY</option>
+                <option >ORDINARY PASS</option>
+                <option >METRO EXPRESS PASS</option>
+                 <option >METRO DELUXE PASS</option>
+            </select>
+    </fieldset>
+
+
+    <fieldset style="background-color: #f2eeeed8;">
+          <legend><span style="color: blue;"><b>Mode of Payment &Pass Collection</b></span></legend>
+             <label for="paym">Payment Mode <span style="color: red;">*</span>:</label>
+                <select id="paym" required>
+                   <option  selected>Select Payment Mode </option>
+                   <option >Payment at Counter</option>
+                </select> <br><br>
+
+
+             <label for="del">Pass Delivery Mode <span style="color: red;">*</span></label>
+                <select id="del">
+                    <option  selected> Select Pass Delivery Mode</option>
+                    <option >At Counter</option>
+                </select> <br><br>
+
+
+             <label for="vill">Center at which <br>you want to Collect <br>Pass <span style="color: red;">*</span></label>
+               <select id="vill">
+                 <option  selected>Select</option>
+                 <option >RTC ABIDS - HYD[22/07/2025 ]</option>
+                 <option >RTC AFZALGUNJ - HYD | 22/07/2025 |</option>
+                  <option >RTC AIRPORT - HYD | 21/07/2025 |</option>
+              <option >RTC ARAMGHAR - HYD | 22/07/2025 |</option>
+              <option >RTC BALA NAGAR - HYD | 22/07/2025 |</option>
+            <option >RTC BORABANDA - HYD | 21/07/2025 |</option>
+              <option > RTC CHARMINAR - HYD | 21/07/2025 |</option>
+              <option value="">RTC CBS - HYD | 22/07/2025 |</option>
+              <option value="">RTC IBRAHIMPATNAM - HYD | 22/07/2025 |</option>
+              <option value="">RTC JBS - HYD | 21/07/2025 |</option>
+              <option value="">RTC DILSUKHNAGAR - HYD | 22/07/2025 |</option>
+              <option value=""> RTC ECIL - HYD | 22/07/2025 |</option>
+              <option value=""> RTC FAROOQNAGAR - HYD | 22/07/2025 |</option>
+              <option value="">RTC GHATKESAR - HYD | 22/07/2025 |</option>
+              <option value="">RTC HAYATHNAGAR - HYD | 22/07/2025 |</option>
+              <option value="">RTC KACHIGUDA - HYD | 22/07/2025 |</option>
+              <option value="">RTC KOTI - HYD | 22/07/2025 |</option>
+              <option value="">RTC KPHB - HYD | 22/07/2025 |</option>
+                <option value="">RTC KUKATPALLY - HYD | 22/07/2025 |</option>
+            </select>
+    </fieldset>
+    </form>
+    <br><br>
+
+
+    <footer>
+        <center>
+          <input type="submit"value="submit"> </span>
+       </center>
+    </footer>
+
+
+</body>
+</html>
